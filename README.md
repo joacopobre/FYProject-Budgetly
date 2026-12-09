@@ -1,5 +1,6 @@
-
 # Budgetly
+
+[![CI](https://github.com/joacopobre/FYProject-Budgetly/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/joacopobre/FYProject-Budgetly/actions/workflows/ci.yml)
 
 > A full-stack personal finance app built with Next.js 15, TypeScript, and PostgreSQL — featuring real-time budget tracking, CSV bank import, Google OAuth, and transactional email.
 
@@ -39,18 +40,18 @@ Built as a Final Year Project at the **University of Salford**, this is a produc
 
 ## Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | Next.js 15 (App Router) |
-| Language | TypeScript |
-| Styling | Tailwind CSS v4 |
-| Database | PostgreSQL (Neon serverless) |
-| ORM | Prisma v7 |
-| Auth | NextAuth.js |
-| Email | Resend |
-| Animations | Framer Motion |
-| Charts | Recharts |
-| Deployment | Vercel |
+| Layer      | Technology                   |
+| ---------- | ---------------------------- |
+| Framework  | Next.js 15 (App Router)      |
+| Language   | TypeScript                   |
+| Styling    | Tailwind CSS v4              |
+| Database   | PostgreSQL (Neon serverless) |
+| ORM        | Prisma v7                    |
+| Auth       | NextAuth.js                  |
+| Email      | Resend                       |
+| Animations | Framer Motion                |
+| Charts     | Recharts                     |
+| Deployment | Vercel                       |
 
 ---
 
@@ -136,14 +137,14 @@ Visit [http://localhost:3000](http://localhost:3000).
 
 ## Environment Variables
 
-| Variable | Description |
-|---|---|
-| `DATABASE_URL` | PostgreSQL connection string |
-| `NEXTAUTH_SECRET` | Random secret for NextAuth session encryption |
-| `NEXTAUTH_URL` | Base URL of the app (e.g. `http://localhost:3000`) |
-| `GOOGLE_CLIENT_ID` | Google OAuth client ID |
-| `GOOGLE_CLIENT_SECRET` | Google OAuth client secret |
-| `RESEND_API_KEY` | Resend API key for transactional emails |
+| Variable                 | Description                                          |
+| ------------------------ | ---------------------------------------------------- |
+| `DATABASE_URL`         | PostgreSQL connection string                         |
+| `NEXTAUTH_SECRET`      | Random secret for NextAuth session encryption        |
+| `NEXTAUTH_URL`         | Base URL of the app (e.g. `http://localhost:3000`) |
+| `GOOGLE_CLIENT_ID`     | Google OAuth client ID                               |
+| `GOOGLE_CLIENT_SECRET` | Google OAuth client secret                           |
+| `RESEND_API_KEY`       | Resend API key for transactional emails              |
 
 ---
 
