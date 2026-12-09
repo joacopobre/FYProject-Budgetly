@@ -40,6 +40,19 @@ jobs:
 
       - name: Type check
         run: npx tsc --noEmit
+            - name: DEBUG log font URLs Next cannot read (temporary)
+        run: |
+          cat > /tmp/patch.js <<'EOF'
+          const fs = require('fs');
+          const f = 'node_modules/next/dist/compiled/@next/font/dist/google/loader.js';
+          let s = fs.readFileSync(f, 'utf8');
+          const needle = 'const ext = /\\.(woff|woff2|eot|ttf|otf)$/.exec(googleFontFileUrl)[1];';
+          if (!s.includes(needle)) { console.log('needle not found'); process.exit(1); }
+          s = s.replace(needle, 'if (!/\\.(woff|woff2|eot|ttf|otf)$/.test(googleFontFileUrl)) console.error("BAD-URL:", JSON.stringify(googleFontFileUrl));\n' + needle);
+          fs.writeFileSync(f, s);
+          console.log('patched');
+          EOF
+          node /tmp/patch.js
 
       - name: Build
         run: npm run build
