@@ -40,7 +40,8 @@ jobs:
 
       - name: Type check
         run: npx tsc --noEmit
-            - name: DEBUG log font URLs Next cannot read (temporary)
+
+      - name: DEBUG log font URLs Next cannot read (temporary)
         run: |
           cat > /tmp/patch.js <<'EOF'
           const fs = require('fs');
